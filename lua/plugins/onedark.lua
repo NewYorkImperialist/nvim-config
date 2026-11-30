@@ -39,6 +39,12 @@ return {
       },
 
       colors = {
+        -- Pure black editor background. Sidebars/floats (bg_d) sit just above
+        -- it so their edges stay visible; bg1-3 (cursorline, selection, popups)
+        -- keep their deep-blue tints.
+        bg0 = "#000000",
+        bg_d = "#0b0e14",
+
         -- "deep" comments default to #455574, barely above the #1a212e bg.
         grey = "#6c7d9c",
 

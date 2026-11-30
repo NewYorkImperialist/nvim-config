@@ -1,0 +1,63 @@
+/*
+ * Live-preview stylesheet for markdown-preview.nvim, made to match
+ * jaydenlin.net/blog posts (blog/template.html): Times New Roman, browser
+ * defaults, 700px wide, left-aligned. Replaces the plugin's GitHub-like
+ * markdown.css; the html/body/#id selectors outrank its page.css.
+ */
+
+html body main {
+  background: #fff !important;
+}
+
+html body #page-header {
+  display: none !important;
+}
+
+html body #page-ctn {
+  max-width: 700px !important;
+  margin: 0 !important;
+  padding: 8px;
+  color: #000 !important;
+}
+
+.markdown-body {
+  font-family: "Times New Roman", Times, serif;
+  color: #000;
+  background: #fff;
+}
+
+.markdown-body a {
+  color: #0000ee;
+}
+
+/* The preview adds a link icon to every heading; the built site doesn't. */
+.markdown-body .anchor {
+  display: none;
+}
+
+.markdown-body a:visited {
+  color: #551a8b;
+}
+
+.markdown-body img {
+  max-width: 100%;
+}
+
+.markdown-body pre {
+  overflow-x: auto;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid #000;
+  padding: 2px 6px;
+}
+
+.markdown-body .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
